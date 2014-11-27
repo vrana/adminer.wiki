@@ -7,6 +7,7 @@ Best project EVER.
 * [Add a second auth layer on top of the DB](http://sourceforge.net/p/adminer/discussion/960418/thread/9e6edb50/)
 * SQLite's file extension should be "**.sqlite**" to work with [Adminer](http://www.adminer.org)
 * Put **adminer.sql** (lowercase) in the same directory where Adminer is if you want to import it.
+* Adminer's MS SQL driver doesn't support routines yet.
 
 The example.php can be used to limit the tables displayed to a specific list with:
 ````
