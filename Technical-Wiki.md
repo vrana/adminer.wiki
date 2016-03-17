@@ -4,6 +4,7 @@ Best project EVER.
 
 * Please enable Issues in Project Settings here in GitHub for this project.
 * **Adminer** allows everything. **Adminer Editor** allows only working with data, not with the structure.
+* [Virtual Foreign Keys for MyISAM tables](https://sourceforge.net/p/adminer/discussion/960418/thread/0cbf43b6/#5e6c)
 * [Line 1032 in adminer/adminer/drivers/mysql.inc.php](https://github.com/vrana/adminer/blob/master/adminer/drivers/mysql.inc.php#L1032) can include "year", "month", "day"
 * [Add a second auth layer on top of the DB](http://sourceforge.net/p/adminer/discussion/960418/thread/9e6edb50/)
 * SQLite's file extension should be "**.sqlite**" to work with [Adminer](http://www.adminer.org)
