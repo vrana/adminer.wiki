@@ -12,6 +12,7 @@ Best project EVER.
 * Adminer's MS SQL driver doesn't support routines yet.
 * [Using Non MySQL with Adminer Editor](https://sourceforge.net/p/adminer/discussion/960418/thread/8cc314a0/)
 * [Eight reasons not to use ENUMs in MySQL](http://komlenic.com/244/8-reasons-why-mysqls-enum-data-type-is-evil)
+* [AutoComplete plugin](https://github.com/Elfoslav/nette-ajax-cars/blob/master/libs/dg/adminer-custom/plugins/autocomplete.php) using [Nette-Framework](https://addons.nette.org/vojtech-dobes/nette-ajax-js)
 
 The example.php can be used to limit the tables displayed to a specific list with:
 ````
