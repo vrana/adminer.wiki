@@ -67,3 +67,10 @@ Press the login button
 You can now use adminer on that file.
 
 
+---
+
+
+### Reference:
+
+https://sourceforge.net/p/adminer/discussion/960418/thread/211bcb85/
+
