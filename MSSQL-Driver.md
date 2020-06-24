@@ -1,5 +1,5 @@
 - Adminer 4.7.7:
-replace line #305 to support UDDT:
+replace line #375 in mssql.inc.php to support UDDT:
 
 -- JOIN sys.types t ON c.user_type_id = t.user_type_id
 
