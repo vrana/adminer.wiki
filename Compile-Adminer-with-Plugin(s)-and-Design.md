@@ -1,5 +1,3 @@
-# Compile Adminer with Plugin(s) and Design
-
 ## `compile.php`
 It is possible to compile a specific version of Adminer with only one translation and one database driver with the script `compile.php`
 ```
