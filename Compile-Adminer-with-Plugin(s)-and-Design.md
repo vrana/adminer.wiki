@@ -13,14 +13,14 @@ The [`compile.sh`](https://github.com/FrancoisCapon/LoginToASqlite3DatabaseWitho
 ```bash
 echo -e "\n$step. Load plugin's sources:\n"
 ((step+=1))
-wget -P adminer/plugins/ https://raw.githubusercontent.com/.../master/the-plugin.php
+wget -P adminer/plugins/ https://raw.githubusercontent.com/.../master/my-plugin.php
 echo -e "\n$step. Adding the plugin to the sources\n"
 ((step+=1))
 cat << "EOPHP" >> adminer/adminer/include/bootstrap.inc.php
-include "../plugins/plugin.php";
-include "../plugins/the-plugin.php";
+include "../plugins/plugin.php"; // needed to add plugin(s) to Adminer
+include "../plugins/my-plugin.php";
 function adminer_object() {
-	$plugins = array(new FCSqliteConnectionWithoutCredentials()); 
+	$plugins = array(new MyPluginClasse()); 
 	return new AdminerPlugin($plugins);
  }
 EOPHP
