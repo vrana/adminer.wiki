@@ -1,3 +1,1 @@
-_nguyenthong`_**admin**> > 
-***
-* 
+Adminer Wiki
