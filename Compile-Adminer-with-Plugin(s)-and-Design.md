@@ -3,6 +3,8 @@ It is possible to compile a specific version of Adminer with only one translatio
 ```
 Usage: php compile.php [editor] [driver] [lang]
 Purpose: Compile adminer[-driver][-lang].php or editor[-driver][-lang].php.
+
+php compile.php pgsql ru   # Example compile Adminer for PostgreSQL and Russian language
 ```
 So by adding files and/or pieces of code to the Adminer sources before the compilation, it's possible to **compile a custom version of Adminer**.  
 
