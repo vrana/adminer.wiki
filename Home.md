@@ -1,1 +1,1 @@
-Welcome to the adminer wiki!
+Welcome to the Adminer wiki!
